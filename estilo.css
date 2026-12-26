@@ -1,0 +1,11 @@
+@font-face{font-family:Sora;font-weight:300;src:url(sora-latin-300-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Sora;font-weight:600;src:url(sora-latin-600-normal.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:720px;padding:clamp(32px,8vw,88px) 20px;background:#0c0f1a;color:#eef3ff;font:300 17px/1.6 Sora,system-ui,sans-serif}
+svg{display:block;width:112px;margin-bottom:28px}
+h1{font-weight:300;font-size:clamp(34px,7vw,52px);line-height:1.1;letter-spacing:-.02em;margin:0 0 18px}
+h2{font-weight:600;font-size:19px;margin:36px 0 8px}
+p,ul{margin:0 0 14px}ul{padding-left:1.2em}li{margin-bottom:6px}
+a{color:#a9c4ff}:focus-visible{outline:2px solid #a9c4ff;outline-offset:3px}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid #28304a;color:#a3aec8;font-size:15px}
