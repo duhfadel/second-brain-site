@@ -21,8 +21,18 @@
 <h2>Uso do Google Drive</h2>
 <p>O app pede a permissão <code>drive.file</code>, que dá acesso apenas aos arquivos criados por ele. Usa esses arquivos só para guardar uma cópia das suas anotações e sincronizar seus aparelhos.</p>
 <p>Os dados recebidos do Google não são vendidos, compartilhados com terceiros, usados em anúncios nem usados para treinar modelos de inteligência artificial. O uso segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+<h2>Uso do Gmail</h2>
+<p>Só se você ligar essa opção, o app pede a permissão <code>gmail.modify</code>. Ele a usa para duas coisas:</p>
+<ul>
+<li>Procurar contas, prazos e consultas nos e-mails recentes da caixa de entrada e perguntar se você quer lembrar. A leitura acontece no seu aparelho, e o texto dos e-mails não é guardado.</li>
+<li>Arquivar o e-mail de origem quando você marca a tarefa como feita.</li>
+</ul>
+<p>O app não envia nem apaga e-mails. Cada sugestão guarda só o título, quem enviou, o dia e a referência do e-mail. Se você aceitar, isso vira uma tarefa sua.</p>
+<h2>Uso das notificações de outros apps</h2>
+<p>Só se você ligar essa opção, o app lê as notificações dos apps que você escolher, como o do seu banco ou o WhatsApp, para anotar compras e sugerir lembretes. As dos outros apps são ignoradas, e conversas em grupo também.</p>
+<p>O texto das notificações fica no aparelho só até o app tratá-lo e não entra em nenhuma cópia. O que vira gasto ou tarefa passa a ser uma anotação sua, como as outras.</p>
 <h2>Uso da Agenda</h2>
-<p>Se você permitir, o app lê os compromissos da Agenda do celular para mostrar os de hoje e dos próximos 14 dias. Ele só lê: não cria, não altera, não guarda nem envia esses compromissos.</p>
+<p>Se você permitir, o app lê os compromissos da Agenda do celular para mostrar os de hoje e dos próximos 14 dias. Quando você marca um compromisso como feito, ele sai da Agenda e fica no histórico do app. O app não altera os compromissos com convidados, os que se repetem nem os de outra pessoa.</p>
 <h2>Uso do Claude Code</h2>
 <p>No Mac, se você ligar essa opção, o app lê do Claude Code quanto do seu plano já foi usado e quando ele renova. Guarda só esses números junto com as suas anotações.</p>
 <h2>Anúncios e rastreamento</h2>
@@ -32,7 +42,8 @@
 <li>No aparelho: apague os itens no app ou desinstale o app.</li>
 <li>No Drive: exclua os arquivos que o Second brain criou.</li>
 <li>Para retirar o acesso à Agenda: nas configurações do Android, abra Apps, Second brain, Permissões.</li>
-<li>Para retirar o acesso ao Drive: abra <a href="https://myaccount.google.com/connections">as conexões da sua Conta Google</a> e remova o Second brain.</li>
+<li>Para retirar o acesso às notificações: nas configurações do Android, abra Acesso às notificações e desligue o Second brain.</li>
+<li>Para retirar o acesso ao Drive ou ao Gmail: abra <a href="https://myaccount.google.com/connections">as conexões da sua Conta Google</a> e remova o Second brain.</li>
 </ul>
 <h2>Contato</h2>
 <p>Abra uma mensagem na <a href="https://github.com/duhfadel/second-brain-site/issues">página do projeto no GitHub</a>. Ela é pública, então não inclua dados pessoais.</p>
